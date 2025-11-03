@@ -27,7 +27,8 @@ ifeq ($(strip $(AUDIO_FEATURE_ENABLED_AGM_HIDL)),true)
   LOCAL_CFLAGS += -DAGM_HIDL_ENABLED
 endif
 LOCAL_HEADER_LIBRARIES := libagmclient_headers \
-			  libagm_headers
+			  libagm_headers \
+			  libar-gsl_headers
 
 include $(BUILD_SHARED_LIBRARY)
 
